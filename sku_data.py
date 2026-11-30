@@ -126,12 +126,13 @@ SKU_NAMES = {
     'NOJ050': 'Jolly Snowman', 'NOF066': 'Peppermint Parade', 'NOX42': 'Jungle Jam',
     'NOF072': 'Peach Fizz', 'NOF073': 'Gilded Wild', 'NOF074': 'Ruby Rebel',
     'NVF014': 'Feline Fine', 'NWX006': 'Jungle Jam', 'NWF023': 'Feline Fine',
+    'NPX028': 'Bambi Toffee', 'NPF027': 'Glossy Cheetah',
 }
 
 # ---- 近期新款（明细表里标粉色） ----
 NEW_SKUS = {
-    'NOF072', 'NOF073', 'NOF074', 'NOX42', 'NVF014', 'NWF023',
-    'NWX006',
+    'NOF072', 'NOF073', 'NOF074', 'NOX42', 'NPF027', 'NPX028',
+    'NVF014', 'NWF023', 'NWX006',
 }
 
 # ---- 无尺寸特殊款（独立成行、灰色背景、不参与库位拣货） ----
